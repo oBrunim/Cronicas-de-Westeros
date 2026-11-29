@@ -1,0 +1,25 @@
+# Maven / build
+target/
+out/
+build/
+dist/
+
+# NetBeans
+nbproject/private/
+nbactions.xml
+nb-configuration.xml
+
+# Outras IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.class
+*.log
+out-test/
